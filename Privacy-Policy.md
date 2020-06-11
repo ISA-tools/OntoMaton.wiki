@@ -1,5 +1,3 @@
-# Privacy Policy
- 
 **OntoMaton does not collect any data.**
 
 ## Keeping your data secure 
